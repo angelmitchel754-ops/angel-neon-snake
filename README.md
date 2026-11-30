@@ -2,7 +2,7 @@
 
 A neon arcade Snake game built with React + Vite. Play it live!
 
-**Live Game:** https://angel-neon-snake.netlify.app/
+**Live Game:** https://6b0a9ee0109b6bdfa62454a8--angel-neon-snake.netlify.app/
 
 ## Features
 - 3 Difficulty levels - Chill, Normal, Insane
